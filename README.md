@@ -74,7 +74,7 @@ Atualmente, estou focado em **ingressar no mercado de Desenvolvimento Web**, uni
 
 <!-- Sequência de contribuições (Streak) -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cleiton-AraujoDS&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cleiton-AraujoDS&theme=tokyonight&hide_border=true&background=1a1b27" alt="" />
 </div>
 
 <br/>
